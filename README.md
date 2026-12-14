@@ -44,3 +44,6 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+# Link to Airbnb
+https://www.airbnb.com/rooms/29801383?search_mode=regular_search&adults=1&check_in=2027-01-03&check_out=2027-01-08&children=0&infants=0&pets=0&photo_id=1743667144&source_impression_id=p3_fb840898-ac2f-4039-bcdf-0faa5ec7d42a_958f4f7e-971b-448c-8554-a6f4e8732fb9_0_29801383_7&previous_page_section_name=1000&federated_search_id=fb840898-ac2f-4039-bcdf-0faa5ec7d42a&modal=PHOTO_TOUR_SCROLLABLE
